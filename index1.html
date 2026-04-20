@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГИДРАТОП</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="checkbox" class="modal-toggle" id="toggle-catalog">
+<input type="checkbox" class="modal-toggle" id="toggle-address">
+<input type="checkbox" class="modal-toggle" id="toggle-credit">
+<input type="checkbox" class="modal-toggle" id="toggle-delivery">
+<input type="checkbox" class="modal-toggle" id="toggle-contacts">
+<input type="checkbox" class="modal-toggle" id="toggle-help">
+<input type="checkbox" class="modal-toggle" id="toggle-login">
+<input type="checkbox" class="modal-toggle" id="toggle-cart">
+<input type="checkbox" class="modal-toggle" id="toggle-wish">
+<input type="checkbox" class="modal-toggle" id="toggle-addr-icon">
+
+<input type="radio" class="modal-toggle" name="hero-slide" id="slide1" checked>
+<input type="radio" class="modal-toggle" name="hero-slide" id="slide2">
+<input type="radio" class="modal-toggle" name="hero-slide" id="slide3">
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <label for="toggle-catalog" class="nav-link"><i class="fas fa-th"></i> Тауарлар каталогы</label>
+      <label for="toggle-address" class="nav-link">Бізді қалай табуға болады</label>
+      <label for="toggle-credit"  class="nav-link">Несиеге сатып алу</label>
+      <label for="toggle-delivery" class="nav-link">Жеткізу</label>
+      <label for="toggle-contacts" class="nav-link">Байланыс</label>
+      <label for="toggle-help"    class="nav-link">Көмек</label>
+    </div>
+    <div class="topbar-right">
+      <span><i class="fas fa-phone"></i> +7 (800) 080-33-11</span>
+      <label for="toggle-login" class="nav-link">Кіру / Тіркелу</label>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <svg width="140" height="42" viewBox="0 0 140 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="140" height="42" rx="4" fill="#1a7abf"/>
+        <text x="10" y="27" font-family="Roboto,sans-serif" font-weight="700" font-size="15" fill="white">ГИДРАТОП</text>
+      </svg>
+    </div>
+    <label for="toggle-address" class="header-address">
+      <i class="fas fa-map-marker-alt"></i>
+      <span>Алматы қ.<br><small style="color:#888">Бізді қалай табуға болады</small></span>
+    </label>
+    <div class="search-bar">
+      <input type="text" placeholder="Каталогтан іздеу...">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+    <div class="header-phone">
+      <i class="fas fa-phone"></i>
+      <div><strong>+7 (727) 333-44-55</strong><br><small>ДС–СБ: 10:00 – 20:00</small></div>
+    </div>
+    <div class="header-icons">
+      <label for="toggle-addr-icon" class="hicon"><i class="fas fa-map-marker-alt"></i><span>Мекенжай</span></label>
+      <label for="toggle-login"     class="hicon"><i class="fas fa-user"></i><span>Кіру</span></label>
+      <label for="toggle-wish"      class="hicon"><i class="fas fa-heart"></i><span>Таңдаулылар</span></label>
+      <label for="toggle-cart"      class="hicon cart"><i class="fas fa-shopping-cart"></i><span>Себет</span></label>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-slider">
+    <div class="hero-slide active" id="hs1">
+      <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1440&h=420&fit=crop&auto=format" alt="">
+      <div class="hero-promo">
+        <p class="promo-label">Жиһазға жеңілдіктер</p>
+        <h2>ванна бөлмесіне</h2>
+        <p class="promo-value">дейін <strong>10%</strong></p>
+        <button class="btn-blue">Толығырақ</button>
+      </div>
+    </div>
+    <div class="hero-slide" id="hs2">
+      <img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=1440&h=420&fit=crop&auto=format" alt="">
+      <div class="hero-promo">
+        <p class="promo-label">Жаңа коллекция</p>
+        <h2>Акрил ванналары</h2>
+        <p class="promo-value"><strong>15 000 ₸</strong> бастап</p>
+        <button class="btn-blue">Қарау</button>
+      </div>
+    </div>
+    <div class="hero-slide" id="hs3">
+      <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1440&h=420&fit=crop&auto=format" alt="">
+      <div class="hero-promo">
+        <p class="promo-label">Жаппай сату</p>
+        <h2>Grohe араластырғыштары</h2>
+        <p class="promo-value"><strong>25%</strong> жеңілдік</p>
+        <button class="btn-blue">Сатып алу</button>
+      </div>
+    </div>
+  </div>
+  <div class="hero-dots">
+    <label for="slide1" class="dot-label"></label>
+    <label for="slide2" class="dot-label"></label>
+    <label for="slide3" class="dot-label"></label>
+  </div>
+</section>
+
+<section class="section promos">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Акциялар <span class="bg-text">Stock</span></h2>
+      <a href="#" class="see-all">Барлық акциялар</a>
+    </div>
+    <div class="promo-slider">
+      <button class="slider-arrow"><i class="fas fa-chevron-left"></i></button>
+      <div class="promo-cards">
+        <div class="promo-card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=300&h=180&fit=crop&auto=format" alt=""><div class="promo-badge blue">Аксессуарлар</div><div class="promo-card-info"><p>Қысқы жаппай сату</p></div></div>
+        <div class="promo-card"><img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=300&h=180&fit=crop&auto=format" alt=""><div class="promo-badge green">-15%</div><div class="promo-card-info"><p>Гидромассажды ванналар</p></div></div>
+        <div class="promo-card"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=300&h=180&fit=crop&auto=format" alt=""><div class="promo-badge red">-55%</div><div class="promo-card-info"><p>Ванна бөлмесінің жиһазы</p></div></div>
+        <div class="promo-card"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=300&h=180&fit=crop&auto=format" alt=""><div class="promo-badge orange">Жаңалықтар</div><div class="promo-card-info"><p>Араластырғыштар мен крандар</p></div></div>
+      </div>
+      <button class="slider-arrow"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="section products-tabs">
+  <div class="container">
+    <div class="tabs">
+      <span class="tab-label" style="color:#1a7abf;border-bottom:2px solid #1a7abf;margin-bottom:-2px;padding:10px 24px;cursor:default">Сату хиттері</span>
+      <span class="tab-label">Жаңалықтар</span>
+      <span class="tab-label">Қолда бар</span>
+    </div>
+    <div class="tab-filters">
+      <span style="background:#1a7abf;color:#fff;border-color:#1a7abf">Барлығы</span>
+      <span>Дәретханалар</span><span>Ванналар</span><span>Жиһаз</span>
+      <span>Араластырғыштар</span><span>Душ кабиналары</span><span>Радиаторлар</span><span>Аксессуарлар</span>
+    </div>
+    <div class="products-grid">
+      <div class="product-card"><div class="product-badge new">Жаңалық</div><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=220&h=180&fit=crop" alt=""><p class="prod-brand">Grohe</p><p class="prod-name">Grohe Eurosmart душ жинағы</p><div class="prod-price">85 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><div class="product-badge hit">Хит</div><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=220&h=180&fit=crop" alt=""><p class="prod-brand">Villeroy &amp; Boch</p><p class="prod-name">Subway 3.0 іліп қоятын унитаз</p><div class="prod-price">145 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=220&h=180&fit=crop" alt=""><p class="prod-brand">Hansgrohe</p><p class="prod-name">Raindance Select 300 душ бағаны</p><div class="prod-price">210 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><div class="product-badge sale">-20%</div><img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=220&h=180&fit=crop" alt=""><p class="prod-brand">Roca</p><p class="prod-name">The Gap акрил ванна 170×75</p><div class="prod-price">195 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><img src="https://i.pinimg.com/736x/0d/13/c6/0d13c6c0f667aa7f3f6b7c7e192e5453.jpg" alt=""><p class="prod-brand">Jacob Delafon</p><p class="prod-name">Struktura умывальник 60 см</p><div class="prod-price">55 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><div class="product-badge new">Жаңалық</div><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=220&h=180&fit=crop" alt=""><p class="prod-brand">AM·PM</p><p class="prod-name">Gem шкаф-зеркало 80 см</p><div class="prod-price">78 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><div class="product-badge hit">Хит</div><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=220&h=180&fit=crop" alt=""><p class="prod-brand">Grohe</p><p class="prod-name">Rapid SL инсталляция жүйесі</p><div class="prod-price">62 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      <div class="product-card"><div class="product-badge sale">-20%</div><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=220&h=180&fit=crop" alt=""><p class="prod-brand">Hansgrohe</p><p class="prod-name">Logis Classic кран-смеситель</p><div class="prod-price">38 500 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="advantages">
+  <div class="container advantages-inner">
+    <div class="adv-left">
+      <div class="adv-stat"><span class="stat-num">2К</span><span>тауар қолда бар</span></div>
+      <div class="adv-stat"><span class="stat-num">30</span><span>бренд</span></div>
+    </div>
+    <div class="adv-center">
+      <p class="adv-headline">Біз жай ванна бөлмесіне тауар сатпаймыз —<br>біз сізге ең жақсы шешімді табуға көмектесеміз.</p>
+      <div class="adv-grid">
+        <div class="adv-item"><i class="fas fa-truck"></i><div><strong>Жеткізу</strong><br><small>Қаланың кез келген нүктесіне</small></div></div>
+        <div class="adv-item"><i class="fas fa-store"></i><div><strong>Самовывоз</strong><br><small>Ең ыңғайлы нүктелер</small></div></div>
+        <div class="adv-item"><i class="fas fa-star"></i><div><strong>Жоғары сапа</strong><br><small>Тек түпнұсқа өнімдер</small></div></div>
+        <div class="adv-item"><i class="fas fa-percent"></i><div><strong>Үлкен таңдау</strong><br><small>Тауарлардың кең ассортименті</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-banner">
+  <div class="container">
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=320&h=180&fit=crop&auto=format" alt="">
+      <img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=320&h=180&fit=crop&auto=format" alt="">
+      <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=320&h=180&fit=crop&auto=format" alt="">
+      <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=320&h=180&fit=crop&auto=format" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="section categories">
+  <div class="container">
+    <h2 class="section-title">Танымал санаттар <span class="bg-text">Categories</span></h2>
+    <div class="categories-grid">
+      <a href="#" class="cat-card"><img src="https://avatars.mds.yandex.net/get-mpic/1571888/img_id4516816004554004881.png/orig" alt=""><span>Раковиналар</span></a>
+      <a href="#" class="cat-card"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=200&h=130&fit=crop&auto=format" alt=""><span>Дәретханалар</span></a>
+      <a href="#" class="cat-card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=200&h=130&fit=crop&auto=format" alt=""><span>Араластырғыштар</span></a>
+      <a href="#" class="cat-card"><img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=200&h=130&fit=crop&auto=format" alt=""><span>Инсталляция жүйелері</span></a>
+      <a href="#" class="cat-card"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=200&h=130&fit=crop&auto=format" alt=""><span>Ванналар</span></a>
+      <a href="#" class="cat-card"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=200&h=130&fit=crop&auto=format" alt=""><span>Жиһаз ванна бөлмесіне</span></a>
+      <a href="#" class="cat-card"><img src="https://i.pinimg.com/736x/91/ac/0b/91ac0bcc33308de29698e3c40091f310.jpg" alt=""><span>Душ кабиналары</span></a>
+      <a href="#" class="cat-card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=200&h=130&fit=crop&auto=format" alt=""><span>Аксессуарлар</span></a>
+    </div>
+  </div>
+</section>
+<section class="brand-banners">
+  <div class="container">
+    <div class="brand-banner-slider">
+      <button class="slider-arrow"><i class="fas fa-chevron-left"></i></button>
+      <div class="brand-banner-cards">
+        <div class="brand-banner dark"><div class="bb-label green-label">ДЕШЕВЛЕ</div><h3>Arc</h3><p>3 маусым еркіндігі</p><span class="bb-sub">ВАННЫ</span><button class="btn-white">Толығырақ</button></div>
+        <div class="brand-banner light"><div class="bb-riho"><span style="font-size:36px;font-weight:900;color:#1a7abf;letter-spacing:2px;">RIHO</span><p class="bb-discount">барлық модельдерге<br><strong>ЖЕҢІЛДІК 20%</strong></p><button class="btn-blue-sm">Қарау</button></div></div>
+      </div>
+      <button class="slider-arrow"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="section recommended">
+  <div class="container">
+    <h2 class="section-title" style="margin-bottom:20px">Ұсынылған тауарлар <span class="bg-text">Recommendation</span></h2>
+    <div class="products-slider-wrap">
+      <button class="slider-arrow"><i class="fas fa-chevron-left"></i></button>
+      <div class="products-grid">
+        <div class="product-card"><div class="product-badge new">Жаңалық</div><img src="https://i.pinimg.com/1200x/86/45/e8/8645e81b64eef520f6b37275132c4dc6.jpg" alt=""><p class="prod-brand">Grohe</p><p class="prod-name">Grohe Solido іліп қоятын дәретхана</p><div class="prod-price">75 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+        <div class="product-card"><div class="product-badge hit">Хит</div><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=220&h=180&fit=crop&auto=format" alt=""><p class="prod-brand">Villeroy &amp; Boch</p><p class="prod-name">Subway 2.0 умывальникті тумба</p><div class="prod-price">110 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+        <div class="product-card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=220&h=180&fit=crop&auto=format" alt=""><p class="prod-brand">Hansgrohe</p><p class="prod-name">Шаю батырмасы бар инсталляция</p><div class="prod-price">92 500 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+        <div class="product-card"><div class="product-badge sale">-20%</div><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=220&h=180&fit=crop&auto=format" alt=""><p class="prod-brand">Roca</p><p class="prod-name">Roca Genova 170 акрил ванна</p><div class="prod-price">170 000 ₸</div><div class="prod-actions"><button class="btn-cart">Себетке</button><button class="btn-wish"><i class="far fa-heart"></i></button><button class="btn-compare"><i class="fas fa-exchange-alt"></i></button></div></div>
+      </div>
+      <button class="slider-arrow"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="ad-banners">
+  <div class="container">
+    <div class="ad-slider">
+      <button class="slider-arrow"><i class="fas fa-chevron-left"></i></button>
+      <div class="ad-cards">
+        <div class="ad-card"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&h=200&fit=crop&auto=format" alt=""><div class="ad-overlay"><p>МЕРЕКЕ ЖЫЛУЫ</p><p class="ad-sub">қысқы жылыжайдан</p><span class="ad-discount">ЖЕҢІЛДІК 30%</span><br><button class="btn-blue-sm" style="margin-top:8px">Толығырақ</button></div></div>
+        <div class="ad-card light-card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=200&fit=crop&auto=format" alt=""><div class="ad-brand-logo">wasserkraft</div><button class="btn-blue-sm ad-btn-bottom">Толығырақ в каталоге</button></div>
+      </div>
+      <button class="slider-arrow"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="section brands">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Танымал брендтер</h2>
+      <a href="#" class="see-all">Барлық брендтер</a>
+    </div>
+    <div class="brands-slider-wrap">
+      <button class="slider-arrow"><i class="fas fa-chevron-left"></i></button>
+      <div class="brands-list">
+        <div class="brand-item">Villeroy &amp; Boch</div>
+        <div class="brand-item"><em>Jacob Delafon</em></div>
+        <div class="brand-item highlight">hansgrohe</div>
+        <div class="brand-item bold">GROHE</div>
+        <div class="brand-item">Roca</div>
+        <div class="brand-item">AM·PM</div>
+      </div>
+      <button class="slider-arrow"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="section news">
+  <div class="container">
+    <h2 class="section-title" style="margin-bottom:24px">Жаңалықтар мен оқиғалар <span class="bg-text">and events</span></h2>
+    <div class="news-grid">
+      <div class="news-card"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=400&h=220&fit=crop&auto=format" alt=""><div class="news-tag">Толығырақ</div><div class="news-body"><p class="news-date">12 қаңтар 2025</p><h4>Ванна бөлмеңіздің әрбір бұрышындағы стиль, жайлылық пен ыңғайлылық</h4><p>2025 жылғы ванна бөлмесінің жаңа жиһаз коллекциялары каталогымызда...</p></div></div>
+      <div class="news-card"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=400&h=220&fit=crop&auto=format" alt=""><div class="news-tag">Толығырақ</div><div class="news-body"><p class="news-date">5 қаңтар 2025</p><h4>Демалу мен релаксацияға арналған үздік ванналар</h4><p>Қолжетімді бағамен гидромассажды ванналардың кең таңдауы...</p></div></div>
+      <div class="news-card"><img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=400&h=220&fit=crop&auto=format" alt=""><div class="news-tag">Толығырақ</div><div class="news-body"><p class="news-date">28 желтоқсан 2024</p><h4>Қыс соңына дейін барлық сантехникаға жеңілдіктер</h4><p>Арнайы қысқы бағалар бойынша тауар сатып алуға үлгеріңіз...</p></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-banner">
+  <div class="container">
+    <p>Біздің ақпараттық бюллетенге жазылып, ең жақсы ұсыныстарды алыңыз</p>
+    <button class="btn-white">Жазылу</button>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <svg width="130" height="40" viewBox="0 0 130 40" class="footer-logo" xmlns="http://www.w3.org/2000/svg"><text x="0" y="28" font-family="Roboto,sans-serif" font-weight="700" font-size="18" fill="white">ГИДРАТОП</text></svg>
+      <div class="footer-social"><a href="#"><i class="fab fa-vk"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook"></i></a></div>
+      <div class="footer-pay"><span class="pay-icon">VISA</span><span class="pay-icon">MC</span><span class="pay-icon">МИР</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Сатып алушыларға</h4>
+      <ul><li><a href="#">Тапсырыс қалай беруге болады</a></li><li><a href="#">Жеткізу</a></li><li><a href="#">Төлем</a></li><li><a href="#">Тауарды қайтару</a></li><li><a href="#">Кепілдік</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Компания</h4>
+      <ul><li><a href="#">Біз туралы</a></li><li><a href="#">Жаңалықтар</a></li><li><a href="#">Бос орындар</a></li><li><a href="#">Серіктестерге</a></li><li><a href="#">Байланыс</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Байланыс</h4>
+      <p><i class="fas fa-phone"></i> +7 (727) 333-44-55</p>
+      <p><i class="fas fa-envelope"></i> info@gidratop.kz</p>
+      <p><i class="fas fa-map-marker-alt"></i> Алматы қ.</p>
+      <p class="footer-hours">ДС–СБ: 10:00 – 20:00</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container">© 2025 ГИДРАТОП. Барлық құқықтар қорғалған.</div></div>
+</footer>
+
+<div class="modal-overlay">
+  <label for="toggle-catalog"  class="modal-overlay-label" id="ov-catalog"></label>
+  <label for="toggle-address"  class="modal-overlay-label" id="ov-address"></label>
+  <label for="toggle-credit"   class="modal-overlay-label" id="ov-credit"></label>
+  <label for="toggle-delivery" class="modal-overlay-label" id="ov-delivery"></label>
+  <label for="toggle-contacts" class="modal-overlay-label" id="ov-contacts"></label>
+  <label for="toggle-help"     class="modal-overlay-label" id="ov-help"></label>
+  <label for="toggle-login"    class="modal-overlay-label" id="ov-login"></label>
+  <label for="toggle-cart"     class="modal-overlay-label" id="ov-cart"></label>
+  <label for="toggle-wish"     class="modal-overlay-label" id="ov-wish"></label>
+  <label for="toggle-addr-icon" class="modal-overlay-label" id="ov-addr"></label>
+</div>
+<div class="modal modal-wide" id="modal-catalog">
+  <div class="modal-header">
+    <h3><i class="fas fa-th"></i> Тауарлар каталогы</h3>
+    <label for="toggle-catalog" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <div class="catalog-grid">
+      <a href="#" class="catalog-item"><i class="fas fa-bath"></i><span>Ванналар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-shower"></i><span>Душ кабиналары</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-sink"></i><span>Раковиналар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-toilet"></i><span>Дәретханалар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-faucet"></i><span>Араластырғыштар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-box"></i><span>Ванна жиһазы</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-thermometer-half"></i><span>Радиаторлар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-tools"></i><span>Аксессуарлар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-cogs"></i><span>Инсталляциялар</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-water"></i><span>Душ бағандары</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-plug"></i><span>Сүлгі кептіргіштер</span></a>
+      <a href="#" class="catalog-item"><i class="fas fa-star"></i><span>Жаңалықтар</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="modal modal-wide" id="modal-address">
+  <div class="modal-header">
+    <h3><i class="fas fa-map-marker-alt"></i> Бізді қалай табуға болады</h3>
+    <label for="toggle-address" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.8!2d76.9286!3d43.2364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38836ec963dc8a07%3A0x8b3a82fce8c3a79!2sAlmaty%2C%20Kazakhstan!5e0!3m2!1skk!2skz!4v1700000000000" width="100%" height="240" style="border:0;border-radius:8px;margin-bottom:16px" allowfullscreen loading="lazy"></iframe>
+    <div class="address-info">
+      <div class="addr-row"><i class="fas fa-map-marker-alt"></i><div><strong>Мекенжай:</strong><br>Алматы қ., Абай даңғылы, 18</div></div>
+      <div class="addr-row"><i class="fas fa-clock"></i><div><strong>Жұмыс уақыты:</strong><br>ДС–СБ: 10:00 – 20:00 | ЖС: демалыс</div></div>
+      <div class="addr-row"><i class="fas fa-phone"></i><div><strong>Телефон:</strong><br><a href="tel:+77273334455">+7 (727) 333-44-55</a></div></div>
+      <div class="addr-row"><i class="fas fa-subway"></i><div><strong>Метро:</strong><br>Абай (5 мин. жаяу)</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-credit">
+  <div class="modal-header">
+    <h3><i class="fas fa-credit-card"></i> Несиеге сатып алу</h3>
+    <label for="toggle-credit" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <div class="credit-highlight"><i class="fas fa-percent" style="font-size:28px;color:#1a7abf"></i><div><strong style="font-size:18px">0% бөліп төлеу</strong><br><small>12 айға дейінгі мерзімге</small></div></div>
+    <div class="credit-steps">
+      <div class="credit-step"><span>1</span><p>25 000 ₸ сомасына тауарлар таңдаңыз</p></div>
+      <div class="credit-step"><span>2</span><p>Себеттегі «Несиеге сатып алу» батырмасын басыңыз</p></div>
+      <div class="credit-step"><span>3</span><p>5 минутта онлайн өтінімді толтырыңыз</p></div>
+      <div class="credit-step"><span>4</span><p>Мақұлдауды алып, тауарды алыңыз</p></div>
+    </div>
+    <div style="margin-bottom:16px"><strong>Серіктес банктер:</strong><div class="bank-list"><span class="bank-tag">Kaspi Bank</span><span class="bank-tag">Халық банк</span><span class="bank-tag">Forte Bank</span><span class="bank-tag">БЦК</span><span class="bank-tag">Jusan Bank</span></div></div>
+    <button class="btn-blue" style="width:100%">Өтінім қалдыру</button>
+  </div>
+</div>
+
+<div class="modal" id="modal-delivery">
+  <div class="modal-header">
+    <h3><i class="fas fa-truck"></i> Жеткізу</h3>
+    <label for="toggle-delivery" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <div class="delivery-option"><div class="deliv-icon"><i class="fas fa-truck"></i></div><div><strong>Курьермен жеткізу</strong><p>Алматы бойынша — 1 950 ₸ бастап. Мерзімі: 1–3 жұмыс күні</p></div></div>
+    <div class="delivery-option"><div class="deliv-icon"><i class="fas fa-store"></i></div><div><strong>Дүкеннен өзіндік алу</strong><p>Тегін. 2 сағат ішінде беруге дайын</p></div></div>
+    <div class="delivery-option"><div class="deliv-icon"><i class="fas fa-box-open"></i></div><div><strong>Көлік компаниясы</strong><p>Қазақстан бойынша. Құны жеке есептеледі</p></div></div>
+    <div class="delivery-option"><div class="deliv-icon" style="background:#e8f5e9;color:#43a047"><i class="fas fa-gift"></i></div><div><strong>Тегін жеткізу</strong><p><strong style="color:#1a7abf">25 000 ₸</strong> бастап тапсырыс берсеңіз — жеткізу тегін!</p></div></div>
+  </div>
+</div>
+
+<div class="modal modal-wide" id="modal-contacts">
+  <div class="modal-header">
+    <h3><i class="fas fa-envelope"></i> Байланыс</h3>
+    <label for="toggle-contacts" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <div class="contacts-grid">
+      <div class="contact-block"><i class="fas fa-phone"></i><div><strong>Телефон</strong><a href="tel:+78000803311">+7 (800) 080-33-11</a><span style="font-size:11px;color:#aaa">Тегін</span><a href="tel:+77273334455">+7 (727) 333-44-55</a></div></div>
+      <div class="contact-block"><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:info@gidratop.kz">info@gidratop.kz</a><a href="mailto:order@gidratop.kz">order@gidratop.kz</a></div></div>
+      <div class="contact-block"><i class="fas fa-map-marker-alt"></i><div><strong>Мекенжай</strong><span>Алматы қ., Абай даңғылы, 18</span></div></div>
+      <div class="contact-block"><i class="fas fa-clock"></i><div><strong>Жұмыс уақыты</strong><span>ДС–СБ: 10:00 – 20:00</span><span>ЖС: демалыс</span></div></div>
+    </div>
+    <div class="contact-form">
+      <p style="margin-bottom:12px"><strong>Бізге жазыңыз:</strong></p>
+      <input type="text" placeholder="Сіздің атыңыз" class="form-input">
+      <input type="tel" placeholder="Телефон нөмірі" class="form-input">
+      <textarea placeholder="Сіздің сұрағыңыз..." class="form-textarea"></textarea>
+      <button class="btn-blue" style="width:100%">Жіберу</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-help">
+  <div class="modal-header">
+    <h3><i class="fas fa-question-circle"></i> Көмек</h3>
+    <label for="toggle-help" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <div class="faq-list">
+      <details class="faq-item"><summary>Тапсырысты қалай беруге болады?</summary><p>Тауарды таңдап, себетке қосып, тапсырысты ресімдеңіз. Менеджеріміз растау үшін қоңырау шалады.</p></details>
+      <details class="faq-item"><summary>Қандай төлем тәсілдері қолжетімді?</summary><p>Қолма-қол, банк картасымен, Kaspi Pay, заңды тұлғалар үшін қолма-қол емес есеп айырысу.</p></details>
+      <details class="faq-item"><summary>Тауарды қалай қайтаруға болады?</summary><p>Тиісті сападағы тауарды чек болған жағдайда 14 күн ішінде қайтаруға болады.</p></details>
+      <details class="faq-item"><summary>Тауарларға кепілдік бар ма?</summary><p>Иә, барлық тауарларға 1-ден 5 жылға дейін өндіруші кепілдігі беріледі.</p></details>
+      <details class="faq-item"><summary>Монтажды тапсырыс беруге бола ма?</summary><p>Иә! Біз сантехника орнату қызметтерін ұсынамыз.</p></details>
+      <details class="faq-item"><summary>Тапсырысымды қалай қадағалауға болады?</summary><p>Ресімдегеннен кейін электрондық поштаңызға трек-нөмір келеді.</p></details>
+    </div>
+  </div>
+</div>
+
+<div class="modal modal-sm" id="modal-login">
+  <div class="modal-header">
+    <h3><i class="fas fa-user"></i> Жеке кабинет</h3>
+    <label for="toggle-login" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <input type="radio" name="login-tab" id="ltab-login" class="ltab-radio" checked>
+    <input type="radio" name="login-tab" id="ltab-reg"   class="ltab-radio">
+    <div class="login-tabs">
+      <label for="ltab-login" class="ltab-label">Кіру</label>
+      <label for="ltab-reg"   class="ltab-label">Тіркелу</label>
+    </div>
+    <div id="login-form">
+      <input type="email" placeholder="Email" class="form-input">
+      <input type="password" placeholder="Құпия сөз" class="form-input">
+      <a href="#" style="font-size:12px;color:#1a7abf;display:block;margin-bottom:12px">Құпия сөзді ұмыттыңыз ба?</a>
+      <button class="btn-blue" style="width:100%">Кіру</button>
+    </div>
+    <div id="reg-form">
+      <input type="text" placeholder="Аты-жөніңіз" class="form-input">
+      <input type="email" placeholder="Email" class="form-input">
+      <input type="tel" placeholder="Телефон нөмірі" class="form-input">
+      <input type="password" placeholder="Құпия сөз" class="form-input">
+      <button class="btn-blue" style="width:100%">Тіркелу</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal modal-cart" id="modal-cart">
+  <div class="modal-header">
+    <h3><i class="fas fa-shopping-cart"></i> Себет</h3>
+    <label for="toggle-cart" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body" style="text-align:center;padding:40px 0;color:#aaa">
+    <i class="fas fa-shopping-cart" style="font-size:48px;margin-bottom:12px;display:block;color:#ddd"></i>
+    <p>Себет бос</p>
+  </div>
+</div>
+<div class="modal modal-cart" id="modal-wish">
+  <div class="modal-header">
+    <h3><i class="fas fa-heart"></i> Таңдаулылар</h3>
+    <label for="toggle-wish" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body" style="text-align:center;padding:40px 0;color:#aaa">
+    <i class="fas fa-heart" style="font-size:48px;margin-bottom:12px;display:block;color:#ffcdd2"></i>
+    <p>Сақталған тауарлар жоқ</p>
+  </div>
+</div>
+<div class="modal modal-sm" id="modal-addr-icon">
+  <div class="modal-header">
+    <h3><i class="fas fa-map-marker-alt"></i> Біздің мекенжай</h3>
+    <label for="toggle-addr-icon" class="modal-close-label"><i class="fas fa-times"></i></label>
+  </div>
+  <div class="modal-body">
+    <div class="address-info">
+      <div class="addr-row"><i class="fas fa-map-marker-alt"></i><div><strong>Дүкен мекенжайы:</strong><br>Алматы қ., Абай даңғылы, 18</div></div>
+      <div class="addr-row"><i class="fas fa-clock"></i><div><strong>Жұмыс уақыты:</strong><br>ДС–СБ: 10:00 – 20:00</div></div>
+      <div class="addr-row"><i class="fas fa-phone"></i><div><strong>Телефон:</strong><br><a href="tel:+77273334455">+7 (727) 333-44-55</a></div></div>
+      <div class="addr-row"><i class="fas fa-subway"></i><div><strong>Метро:</strong><br>Абай (5 мин. жаяу)</div></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
